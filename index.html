@@ -1,17 +1,714 @@
-<!doctype html><html lang="en"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#250044"><title>Malopp's Little Universe</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Pinyon+Script&family=Playpen+Sans:wght@400;500;600&family=DM+Serif+Display&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet"><style>
-:root{--plum:#250044;--orchid:#7D2D8D;--raspberry:#CE104B;--violet:#C77BF8;--pink:#FC6099;--pale:#FAD6FA;--serif:'DM Serif Display',Georgia,serif;--classic:'Playfair Display',Georgia,serif;--hand:'Playpen Sans','Trebuchet MS',sans-serif;--script:'Pinyon Script','Brush Script MT',cursive;--display:'Caprasimo','DM Serif Display',Georgia,serif}*{box-sizing:border-box}html,body{margin:0;min-height:100%;overflow-x:hidden}body{background:var(--plum);color:var(--pale);font-family:var(--hand)}button{font:inherit}button:focus-visible{outline:3px solid var(--pink);outline-offset:5px}.universe{position:fixed;inset:0;overflow:hidden;z-index:-1;background:radial-gradient(ellipse at 50% 105%,#64256e 0%,var(--plum) 65%)}.aurora{position:absolute;width:95vw;height:62vh;filter:blur(58px);opacity:.55;border-radius:50%;animation:drift 13s ease-in-out infinite alternate}.aurora.a{left:-24%;top:3%;background:linear-gradient(110deg,var(--orchid),var(--violet),var(--pink))}.aurora.b{right:-30%;top:27%;background:linear-gradient(120deg,var(--raspberry),var(--orchid),var(--violet));animation-delay:-6s}.stars{position:absolute;inset:0;opacity:.8;background-image:radial-gradient(1.5px 1.5px at 12% 20%,#fff 99%,transparent),radial-gradient(1px 1px at 75% 14%,#fff 99%,transparent),radial-gradient(2px 2px at 65% 70%,#fff 99%,transparent),radial-gradient(1px 1px at 22% 85%,#fff 99%,transparent),radial-gradient(1.5px 1.5px at 88% 43%,#fff 99%,transparent);background-size:290px 260px;animation:twinkle 4s ease-in-out infinite alternate}@keyframes drift{to{transform:translate(13%,10%) rotate(18deg)}}@keyframes twinkle{to{opacity:.3}}.stage{min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:calc(20px + env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) calc(20px + env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left))}.page{width:min(100%,590px);min-width:0;position:relative;text-align:center;padding:clamp(30px,7vw,62px) clamp(20px,6vw,52px);border-radius:32px;border:1px solid #fad6fa60;background:linear-gradient(145deg,#fad6fa18,#7d2d8d26);box-shadow:0 20px 80px #12001f90;backdrop-filter:blur(17px);-webkit-backdrop-filter:blur(17px);animation:appear .7s ease both}.page.light{background:linear-gradient(155deg,#fff0ff,#f5c9f3);color:var(--plum);border-color:#fff}.page.light p,.page.light .overline{color:#55255e}.page[hidden]{display:none}.overline{font-family:var(--classic);font-weight:400;text-transform:none;letter-spacing:.19em;font-size:clamp(.65rem,2.4vw,.77rem);font-weight:600;color:#f7cbff}.script{font:clamp(2.5rem,10vw,4.6rem)/1.1 var(--script);color:var(--pale);margin:8px 0 0}.page.light .script{color:var(--orchid)}h1{font:400 clamp(3.25rem,13vw,5.8rem)/1.02 var(--display);letter-spacing:-.035em;margin:8px 0 20px;color:#fff4ff;text-shadow:0 0 38px #c77bf85c}h1 span{display:block;color:var(--pale)}h2{font:400 clamp(2.4rem,10vw,4rem)/1.1 var(--serif);margin:12px 0;color:var(--plum)}.name{font-family:Georgia,serif;font-weight:900;letter-spacing:-.07em}p{font-size:clamp(.9rem,3.5vw,1.05rem);line-height:1.85;max-width:34ch;margin:14px auto 0;color:#fce7fa}.romantic-verse{font-family:var(--classic);font-weight:400}.cta{font-family:var(--serif)}.small{font-family:var(--classic)}.divider{display:flex;align-items:center;justify-content:center;gap:16px;color:var(--pink);font-size:26px;margin:20px auto}.divider:before,.divider:after{content:'';height:1px;width:50px;background:linear-gradient(90deg,transparent,var(--pink))}.divider:after{transform:rotate(180deg)}.cta{display:inline-flex;align-items:center;justify-content:center;min-height:50px;max-width:100%;margin-top:28px;padding:13px 25px;border-radius:100px;border:1px solid #fff8;background:linear-gradient(110deg,var(--violet),var(--pale),var(--pink));color:var(--plum);font-size:.88rem;font-weight:600;cursor:pointer;box-shadow:0 12px 32px #fc609944;transition:transform .2s,box-shadow .2s}.cta:hover{transform:translateY(-3px);box-shadow:0 16px 40px #fc609977}.secondary{background:transparent;color:var(--plum);border:1px solid var(--orchid);box-shadow:none}.small{font-size:.73rem;letter-spacing:.08em;opacity:.8;margin-top:22px}.decor{position:absolute;pointer-events:none}.heart{top:15px;right:25px;font-size:32px;color:var(--violet);animation:pulse 3s ease-in-out infinite}.spark{bottom:18px;left:25px;font-size:31px;color:var(--pink)}.flower{top:28px;left:22px;color:var(--pink);font-size:26px}@keyframes pulse{50%{transform:scale(1.16)}}@keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}@media(max-width:380px){.page{border-radius:24px;padding:36px 19px}.decor{opacity:.65}.overline{letter-spacing:.12em}}@media(min-width:700px){.stage{padding:50px}.page{min-height:540px;display:flex;flex-direction:column;align-items:center;justify-content:center}.page[hidden]{display:none}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
-/* Responsive Birthday Heading */
-
-#welcome h1 {
-    font-size: clamp(2.5rem, 7vw, 4rem);
-    line-height: 1.12;
-}
-
-@media (max-width: 480px) {
-    #welcome h1 {
-        font-size: clamp(2.2rem, 9vw, 3rem);
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#240046">
+  <title>Malopp's Little Universe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Pinyon+Script&family=Playpen+Sans:wght@400;500;600&family=DM+Serif+Display&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --plum: #240046;
+      --violet: #7B2D8B;
+      --lilac: #C77DFF;
+      --blush: #FFD6FF;
+      --pink: #FF6B9D;
+      --cherry: #C9184A;
+      --serif: 'DM Serif Display', Georgia, serif;
+      --classic: 'Playfair Display', Georgia, serif;
+      --hand: 'Playpen Sans', 'Trebuchet MS', sans-serif;
+      --script: 'Pinyon Script', 'Brush Script MT', cursive;
+      --display: 'Caprasimo', 'DM Serif Display', Georgia, serif;
     }
-}
-</style></head><body><div class="universe" aria-hidden="true"><div class="aurora a"></div><div class="aurora b"></div><div class="stars"></div></div><main class="stage"><section class="page" id="welcome"><span class="decor flower" aria-hidden="true">✿</span><span class="decor heart" aria-hidden="true">♥</span><span class="decor spark" aria-hidden="true">✧</span><div class="overline">a little universe made for you, my universe</div><div class="script">To my dearest</div><h1>Happy Birthday,<span>Malopp</span></h1><div class="divider" aria-hidden="true">✦</div><p class="romantic-verse">In every place, in every season, in every situation, in every mood, in every day and time, you will always be the brightest star in my darkest sky, the magic in my ordinary days, and the love I'll always choose.</p><button type="button" class="cta" id="enter">✧ Enter Our Universe ✧</button><div class="small">With all my love, for Malopp ♡</div></section><section class="page light" id="letter" hidden aria-live="polite"><span class="decor heart" aria-hidden="true">♥</span><span class="decor spark" aria-hidden="true">✧</span><div class="overline">Chapter One · A little note</div><div class="script">For my Malopp</div><h2>You are my favorite kind of magic.</h2><div class="divider" aria-hidden="true">✦</div><p>Every day with you adds a little more color to my universe. Today, I hope you feel as special as you make my world feel.</p><p>Happy birthday, my love. 💜</p><button type="button" class="cta secondary" id="back">← Back to the stars</button><div class="small">A FIRST GLIMPSE · MORE CHAPTERS TO COME</div></section></main><script>
-const welcome=document.getElementById('welcome');const letter=document.getElementById('letter');function navigate(to){welcome.hidden=to!=='welcome';letter.hidden=to!=='letter';const target=to==='welcome'?welcome:letter;target.style.animation='none';void target.offsetWidth;target.style.animation='';window.scrollTo({top:0,behavior:'instant'});}document.getElementById('enter').addEventListener('click',()=>navigate('letter'));document.getElementById('back').addEventListener('click',()=>navigate('welcome'));
-</script></body></html>
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body { margin: 0; min-height: 100%; overflow-x: hidden; }
+    body {
+      background: var(--plum);
+      color: var(--blush);
+      font-family: var(--hand);
+    }
+
+    /* Aurora & Stars Background */
+    .universe {
+      position: fixed; inset: 0; overflow: hidden; z-index: -1;
+      background: radial-gradient(ellipse at 50% 105%, #5a1870 0%, var(--plum) 68%);
+    }
+    .aurora {
+      position: absolute; width: 95vw; height: 62vh;
+      filter: blur(58px); opacity: .55; border-radius: 50%;
+      animation: drift 13s ease-in-out infinite alternate;
+    }
+    .aurora.a { left: -24%; top: 3%; background: linear-gradient(110deg, var(--violet), var(--lilac), var(--pink)); }
+    .aurora.b { right: -30%; top: 27%; background: linear-gradient(120deg, var(--cherry), var(--violet), var(--lilac)); animation-delay: -6s; }
+    .stars {
+      position: absolute; inset: 0; opacity: .8;
+      background-image:
+        radial-gradient(1.5px 1.5px at 12% 20%, #fff 99%, transparent),
+        radial-gradient(1px 1px at 75% 14%, #fff 99%, transparent),
+        radial-gradient(2px 2px at 65% 70%, #fff 99%, transparent),
+        radial-gradient(1px 1px at 22% 85%, #fff 99%, transparent),
+        radial-gradient(1.5px 1.5px at 88% 43%, #fff 99%, transparent);
+      background-size: 290px 260px;
+      animation: twinkle 4s ease-in-out infinite alternate;
+    }
+    @keyframes drift { to { transform: translate(13%, 10%) rotate(18deg); } }
+    @keyframes twinkle { to { opacity: .3; } }
+
+    /* Floating Music Control */
+    .music-pill {
+      position: fixed;
+      top: calc(14px + env(safe-area-inset-top));
+      right: calc(14px + env(safe-area-inset-right));
+      z-index: 50;
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 8px 14px; border-radius: 999px;
+      border: 1px solid #ffd6ff55;
+      background: rgba(36, 0, 70, 0.72);
+      color: var(--blush);
+      font-family: var(--classic); font-size: .78rem;
+      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      cursor: pointer; box-shadow: 0 8px 24px rgba(0,0,0,.35);
+      transition: transform .2s, opacity .3s;
+    }
+    .music-pill[hidden] { display: none; }
+    .music-pill:active { transform: scale(.96); }
+    .music-dot {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: var(--pink); box-shadow: 0 0 10px var(--pink);
+    }
+    .music-pill.paused .music-dot { background: #aaa; box-shadow: none; }
+
+    /* Stage & Card */
+    .stage {
+      min-height: 100vh; min-height: 100svh;
+      display: grid; place-items: center;
+      padding: calc(56px + env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) calc(24px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+    }
+    .page {
+      width: min(100%, 580px); min-width: 0; position: relative;
+      text-align: center;
+      padding: clamp(28px, 6.5vw, 56px) clamp(20px, 5.5vw, 48px);
+      border-radius: 32px;
+      border: 1px solid #ffd6ff55;
+      background: linear-gradient(145deg, rgba(255, 214, 255, 0.11), rgba(123, 45, 139, 0.22));
+      box-shadow: 0 20px 80px rgba(18, 0, 31, 0.65);
+      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      animation: appear .65s ease both;
+    }
+    .page.light {
+      background: linear-gradient(155deg, #fff2ff, #f6cdf5);
+      color: var(--plum); border-color: #fff;
+    }
+    .page.light p, .page.light .overline, .page.light .small { color: #542260; }
+    .page.light .script { color: var(--violet); }
+    .page.light h2 { color: var(--plum); }
+    .page[hidden] { display: none; }
+
+    /* Typography */
+    .overline {
+      font-family: var(--classic); font-weight: 600;
+      letter-spacing: .16em; font-size: clamp(.65rem, 2.4vw, .76rem);
+      color: #f7cbff; text-transform: uppercase;
+    }
+    .script {
+      font: clamp(2.4rem, 10vw, 4.4rem)/1.1 var(--script);
+      color: var(--blush); margin: 8px 0 0;
+    }
+    h1 {
+      font: 400 clamp(3rem, 12.5vw, 5.2rem)/1.03 var(--display);
+      letter-spacing: -.03em; margin: 8px 0 18px;
+      color: #fff4ff; text-shadow: 0 0 36px rgba(199, 125, 255, 0.45);
+    }
+    h1 span { display: block; color: var(--blush); }
+    h2 {
+      font: 400 clamp(1.85rem, 7.5vw, 2.8rem)/1.15 var(--serif);
+      margin: 10px 0 12px; color: #fff4ff;
+    }
+    p {
+      font-size: clamp(.92rem, 3.6vw, 1.04rem);
+      line-height: 1.8; max-width: 38ch; margin: 12px auto 0;
+      color: #fce7fa;
+    }
+    .romantic-verse { font-family: var(--classic); font-weight: 400; }
+    .small { font-family: var(--classic); font-size: .74rem; letter-spacing: .08em; opacity: .82; margin-top: 20px; }
+
+    .divider {
+      display: flex; align-items: center; justify-content: center;
+      gap: 14px; color: var(--pink); font-size: 22px; margin: 18px auto;
+    }
+    .divider:before, .divider:after {
+      content: ''; height: 1px; width: 46px;
+      background: linear-gradient(90deg, transparent, var(--pink));
+    }
+    .divider:after { transform: rotate(180deg); }
+
+    /* Buttons */
+    .btn-row { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 24px; }
+    .cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 48px; max-width: 100%; padding: 12px 24px;
+      border-radius: 100px; border: 1px solid #fff8;
+      background: linear-gradient(110deg, var(--lilac), var(--blush), var(--pink));
+      color: var(--plum); font-family: var(--serif); font-size: .95rem;
+      cursor: pointer; box-shadow: 0 10px 28px rgba(255, 107, 157, 0.35);
+      transition: transform .2s, box-shadow .2s, opacity .2s;
+    }
+    .cta:hover { transform: translateY(-2px); box-shadow: 0 14px 36px rgba(255, 107, 157, 0.55); }
+    .cta:disabled { opacity: .5; cursor: not-allowed; transform: none; }
+    .cta.secondary {
+      background: transparent; color: var(--blush);
+      border: 1px solid rgba(255, 214, 255, 0.45); box-shadow: none;
+    }
+    .page.light .cta.secondary { color: var(--plum); border-color: var(--violet); }
+
+    /* Decor */
+    .decor { position: absolute; pointer-events: none; }
+    .heart { top: 14px; right: 22px; font-size: 28px; color: var(--lilac); animation: pulse 3s ease-in-out infinite; }
+    .spark { bottom: 16px; left: 22px; font-size: 26px; color: var(--pink); }
+    .flower { top: 22px; left: 20px; color: var(--pink); font-size: 24px; }
+    @keyframes pulse { 50% { transform: scale(1.16); } }
+    @keyframes appear { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+
+    /* Mood Slider */
+    .mood-box {
+      margin: 20px auto 8px; padding: 20px 18px; border-radius: 22px;
+      background: rgba(36, 0, 70, 0.38); border: 1px solid rgba(255, 214, 255, 0.25);
+    }
+    .mood-emoji { font-size: 3.2rem; line-height: 1.1; transition: transform .2s; }
+    .mood-label { font-family: var(--serif); font-size: 1.25rem; color: #fff; margin-top: 6px; }
+    .mood-score { font-family: var(--classic); font-size: .85rem; color: var(--blush); opacity: .9; }
+    input[type="range"].slider {
+      -webkit-appearance: none; appearance: none; width: 100%; height: 10px;
+      border-radius: 999px; margin: 18px 0 6px; outline: none;
+      background: linear-gradient(90deg, var(--violet), var(--lilac), var(--pink));
+    }
+    input[type="range"].slider::-webkit-slider-thumb {
+      -webkit-appearance: none; appearance: none; width: 28px; height: 28px;
+      border-radius: 50%; background: #fff; border: 3px solid var(--cherry);
+      box-shadow: 0 0 16px var(--pink); cursor: pointer;
+    }
+
+    /* Inputs & Forms */
+    .input-group { text-align: left; margin-top: 14px; }
+    .input-group label { display: block; font-size: .84rem; margin-bottom: 6px; color: var(--blush); font-family: var(--classic); }
+    .field {
+      width: 100%; padding: 12px 15px; border-radius: 16px;
+      border: 1px solid rgba(255, 214, 255, 0.4);
+      background: rgba(36, 0, 70, 0.45); color: #fff;
+      font-family: var(--hand); font-size: .95rem; outline: none;
+    }
+    .field::placeholder { color: rgba(255, 214, 255, 0.55); }
+    .field:focus { border-color: var(--pink); box-shadow: 0 0 0 3px rgba(255, 107, 157, 0.25); }
+    textarea.field { min-height: 100px; resize: vertical; }
+    .pw-input { text-align: center; letter-spacing: .2em; font-size: 1.15rem; max-width: 260px; margin: 14px auto 0; display: block; }
+    .error-msg { color: #ff9eb8; font-size: .85rem; margin-top: 8px; min-height: 20px; }
+
+    /* Cake & Candle */
+    .cake-wrap { margin: 18px auto; position: relative; width: 170px; height: 175px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; }
+    .candle { width: 16px; height: 52px; background: repeating-linear-gradient(45deg, #fff, #fff 6px, var(--pink) 6px, var(--pink) 12px); border-radius: 5px 5px 0 0; position: relative; z-index: 2; }
+    .flame {
+      position: absolute; top: -28px; left: 50%; transform: translateX(-50%);
+      width: 18px; height: 28px; border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+      background: radial-gradient(circle at 50% 70%, #fff 10%, #ffd166 55%, #ff6b9d 95%);
+      box-shadow: 0 0 24px #ffd166, 0 0 42px var(--pink);
+      animation: flicker .18s infinite alternate;
+      transition: opacity .4s, transform .4s;
+    }
+    .flame.out { opacity: 0; transform: translateX(-50%) scale(0.2); animation: none; }
+    @keyframes flicker { to { transform: translateX(-50%) scale(1.06) rotate(2deg); } }
+    .cake-top { width: 150px; height: 34px; background: var(--blush); border-radius: 18px 18px 8px 8px; position: relative; z-index: 1; box-shadow: inset 0 -6px 0 var(--pink); }
+    .cake-body { width: 140px; height: 64px; background: linear-gradient(180deg, var(--lilac), var(--violet)); border-radius: 0 0 18px 18px; box-shadow: 0 12px 28px rgba(0,0,0,.35); }
+    .timer-badge { font-family: var(--display); font-size: 2rem; color: #fff; margin: 10px 0 4px; min-height: 44px; }
+
+    /* Photos */
+    .photo-frame {
+      width: min(100%, 300px); aspect-ratio: 4/5; margin: 18px auto;
+      border-radius: 24px; overflow: hidden; padding: 8px;
+      background: linear-gradient(135deg, var(--blush), var(--lilac), var(--pink));
+      box-shadow: 0 16px 40px rgba(0,0,0,.4);
+    }
+    .photo-frame img { width: 100%; height: 100%; object-fit: cover; border-radius: 18px; display: block; background: var(--plum); }
+
+    /* Tabs for Words From My Heart */
+    .tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 16px 0; }
+    .tab-btn {
+      padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(123, 45, 139, 0.35);
+      background: rgba(255,255,255,.55); color: var(--plum);
+      font-family: var(--serif); font-size: .82rem; cursor: pointer; transition: .2s;
+    }
+    .tab-btn.active { background: var(--violet); color: #fff; border-color: var(--violet); }
+    .letter-card {
+      text-align: left; padding: 18px 20px; border-radius: 20px;
+      background: rgba(255, 255, 255, 0.72); color: var(--plum);
+      font-family: var(--classic); line-height: 1.8; font-size: .96rem;
+      min-height: 170px;
+    }
+
+    /* Closing Photo Collage Animation */
+    .collage {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px;
+      margin: 18px auto; max-width: 360px;
+    }
+    .collage-item {
+      aspect-ratio: 1/1; border-radius: 18px; overflow: hidden; padding: 5px;
+      background: linear-gradient(135deg, var(--blush), var(--pink));
+      box-shadow: 0 10px 24px rgba(0,0,0,.35);
+      animation: floatCard 4s ease-in-out infinite alternate;
+    }
+    .collage-item:nth-child(2) { animation-delay: -1s; transform: rotate(2deg); }
+    .collage-item:nth-child(3) { animation-delay: -2s; transform: rotate(-2deg); }
+    .collage-item:nth-child(4) { animation-delay: -3s; }
+    .collage-item img { width: 100%; height: 100%; object-fit: cover; border-radius: 13px; display: block; background: var(--plum); }
+    @keyframes floatCard { from { transform: translateY(0); } to { transform: translateY(-8px); } }
+
+    @media (max-width: 380px) {
+      .page { border-radius: 24px; padding: 28px 18px; }
+      .decor { opacity: .6; }
+    }
+  </style>
+</head>
+<body>
+  <div class="universe" aria-hidden="true">
+    <div class="aurora a"></div>
+    <div class="aurora b"></div>
+    <div class="stars"></div>
+  </div>
+
+  <!-- Background Audio (supports both capitalized & lowercase filename) -->
+  <audio id="bgm" loop preload="auto">
+    <source src="Your%20Favorite%20Song.mp3" type="audio/mpeg">
+    <source src="your%20favorite%20song.mp3" type="audio/mpeg">
+  </audio>
+  <button type="button" class="music-pill" id="musicToggle" hidden aria-label="Toggle Music">
+    <span class="music-dot"></span>
+    <span id="musicText">Bubbly · Playing</span>
+  </button>
+
+  <!-- Hidden Netlify Form for Detection -->
+  <form name="malopp-wishes" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+    <input type="hidden" name="form-name" value="malopp-wishes">
+    <input name="bot-field">
+    <input name="submission_type">
+    <input name="mood_before">
+    <input name="wish_1">
+    <input name="wish_2">
+    <input name="wish_3">
+    <input name="wish_4">
+    <input name="wish_5">
+    <textarea name="prayers"></textarea>
+    <input name="anniversary_date">
+    <input name="mood_after">
+  </form>
+
+  <main class="stage">
+    <!-- 1. WELCOME PAGE -->
+    <section class="page" id="p-welcome">
+      <span class="decor flower" aria-hidden="true">✿</span>
+      <span class="decor heart" aria-hidden="true">♥</span>
+      <span class="decor spark" aria-hidden="true">✧</span>
+      <div class="overline">a little universe made for you, my universe</div>
+      <div class="script">To my dearest</div>
+      <h1>Happy Birthday,<span>Malopp</span></h1>
+      <div class="divider" aria-hidden="true">✦</div>
+      <p class="romantic-verse">In every place, in every season, in every situation, in every mood, in every day and time, you will always be the brightest star in my darkest sky, the magic in my ordinary days, and the love I'll always choose.</p>
+      <div class="btn-row">
+        <button type="button" class="cta" onclick="go('p-intro')">✧ Enter Our Universe ✧</button>
+      </div>
+      <div class="small">With all my love, for Malopp ♡</div>
+    </section>
+
+    <!-- 2. INTRO (LDR) -->
+    <section class="page" id="p-intro" hidden>
+      <span class="decor heart" aria-hidden="true">♥</span>
+      <div class="overline">Before we begin</div>
+      <div class="script">Across the miles</div>
+      <h2>Why I made this for you</h2>
+      <div class="divider" aria-hidden="true">✦</div>
+      <p>Even though distance separates us right now, I never want you to feel alone—especially on the day the world was blessed with you.</p>
+      <p>I built this little purple universe so that no matter how far apart we are tonight, you can still feel my love right next to you.</p>
+      <div class="btn-row">
+        <button type="button" class="cta" onclick="go('p-mood-before')">Continue →</button>
+      </div>
+    </section>
+
+    <!-- 3. MOOD CHECKER 1 + START MUSIC -->
+    <section class="page" id="p-mood-before" hidden>
+      <span class="decor spark" aria-hidden="true">✧</span>
+      <div class="overline">Mood Check-In</div>
+      <h2>That is your mood level now</h2>
+      <p>Slide to tell me how your heart feels at this moment.</p>
+      <div class="mood-box">
+        <div class="mood-emoji" id="emojiBefore">✨</div>
+        <div class="mood-label" id="labelBefore">Calm & Curious</div>
+        <div class="mood-score">Mood Level: <span id="valBefore">7</span> / 10</div>
+        <input type="range" min="1" max="10" value="7" class="slider" id="sliderBefore">
+      </div>
+      <div class="small">Tip: Turn up your volume a little 🎵</div>
+      <div class="btn-row">
+        <button type="button" class="cta" id="startMusicBtn">Lock Mood & Play Music ♪</button>
+      </div>
+    </section>
+
+    <!-- 4. PERSIAPAN -->
+    <section class="page" id="p-prep" hidden>
+      <span class="decor flower" aria-hidden="true">✿</span>
+      <div class="overline">Get Ready</div>
+      <div class="script">Take a deep breath</div>
+      <h2>Let's start the ceremonial</h2>
+      <div class="divider" aria-hidden="true">✦</div>
+      <p>Find a cozy spot, get comfortable, and let the music carry you. Tonight is all about celebrating you, my Lala love.</p>
+      <div class="btn-row">
+        <button type="button" class="cta" onclick="go('p-pass-bday')">I'm Ready ✧</button>
+      </div>
+    </section>
+
+    <!-- 5. PASSWORD (TANGGAL LAHIR: 02012002) -->
+    <section class="page" id="p-pass-bday" hidden>
+      <span class="decor heart" aria-hidden="true">♥</span>
+      <div class="overline">Secret Gate</div>
+      <h2>Enter Your Birthday</h2>
+      <p>Only the birthday girl can unlock the next surprise.</p>
+      <input type="password" inputmode="numeric" maxlength="8" class="field pw-input" id="bdayInput" placeholder="DDMMYYYY">
+      <div class="error-msg" id="bdayErr"></div>
+      <div class="btn-row">
+        <button type="button" class="cta" id="unlockBdayBtn">Unlock ✧</button>
+      </div>
+    </section>
+
+    <!-- 6. TIUP LILIN ONLINE -->
+    <section class="page" id="p-candle" hidden>
+      <div class="overline">Birthday Ritual</div>
+      <h2>Make a Wish & Blow the Candle</h2>
+      <div class="cake-wrap">
+        <div class="candle"><div class="flame" id="flame"></div></div>
+        <div class="cake-top"></div>
+        <div class="cake-body"></div>
+      </div>
+      <div class="timer-badge" id="candleTimer"></div>
+      <p id="candleHint">Close your eyes for 15 seconds and whisper your sweetest wish to the stars.</p>
+      <div class="btn-row">
+        <button type="button" class="cta" id="startWishBtn">Start 15s Make-a-Wish ✨</button>
+        <button type="button" class="cta" id="blowBtn" hidden>Blow the Candle! 🌬️</button>
+        <button type="button" class="cta" id="afterCandleBtn" hidden onclick="go('p-hbd-photo')">Open Your Surprise →</button>
+      </div>
+    </section>
+
+    <!-- 7. SELAMAT ULANG TAHUN + FOTO DIA -->
+    <section class="page" id="p-hbd-photo" hidden>
+      <span class="decor heart" aria-hidden="true">♥</span>
+      <div class="overline">January 2nd</div>
+      <div class="script">Happy Birthday</div>
+      <h2>To My Favorite Person</h2>
+      <div class="photo-frame">
+        <img src="lala.jpg" alt="My dearest Lala" onerror="this.style.display='none'">
+      </div>
+      <p class="romantic-verse">May this new chapter bring you endless laughter, gentle mornings, and dreams that come true one by one. You deserve all the magic in the world, Malopp.</p>
+      <div class="btn-row">
+        <button type="button" class="cta" onclick="go('p-words')">Read My Letters 💌</button>
+      </div>
+    </section>
+
+    <!-- 8. KATA-KATA (4 TABS) -->
+    <section class="page light" id="p-words" hidden>
+      <span class="decor heart" aria-hidden="true">♥</span>
+      <div class="overline">From My Heart</div>
+      <h2>Words For My Malopp</h2>
+      <div class="tabs" id="wordTabs">
+        <button type="button" class="tab-btn active" data-tab="0">How I See You</button>
+        <button type="button" class="tab-btn" data-tab="1">Grateful For</button>
+        <button type="button" class="tab-btn" data-tab="2">Wishes For You</button>
+        <button type="button" class="tab-btn" data-tab="3">Wishes For Us</button>
+      </div>
+      <div class="letter-card" id="letterContent"></div>
+      <div class="btn-row">
+        <button type="button" class="cta" onclick="go('p-wishes')">Write Your Wishes ✧</button>
+      </div>
+    </section>
+
+    <!-- 9. TULIS WISH KAMU + HARAPAN DAN DOA + KIRIM (PASSWORD ANNIVERSARY ****2026) -->
+    <section class="page" id="p-wishes" hidden>
+      <div class="overline">Your Birthday Jar</div>
+      <h2>5 Wishes & Prayers</h2>
+      <p>Write down 5 things you wish for most at this age, and your prayers for the year ahead. I'll keep them safe in my heart.</p>
+      <div class="input-group"><label>Wish #1</label><input type="text" class="field" id="w1" placeholder="My first wish..."></div>
+      <div class="input-group"><label>Wish #2</label><input type="text" class="field" id="w2" placeholder="My second wish..."></div>
+      <div class="input-group"><label>Wish #3</label><input type="text" class="field" id="w3" placeholder="My third wish..."></div>
+      <div class="input-group"><label>Wish #4</label><input type="text" class="field" id="w4" placeholder="My fourth wish..."></div>
+      <div class="input-group"><label>Wish #5</label><input type="text" class="field" id="w5" placeholder="My fifth wish..."></div>
+      <div class="input-group">
+        <label>Your Hopes & Prayers</label>
+        <textarea class="field" id="prayers" placeholder="Write your hopes and prayers here..."></textarea>
+      </div>
+      <div class="divider" aria-hidden="true">✦</div>
+      <div class="input-group" style="text-align:center;">
+        <label style="text-align:center;">Seal & Send with Our Anniversary Date</label>
+        <input type="password" inputmode="numeric" maxlength="8" class="field pw-input" id="annivInput" placeholder="DDMMYYYY">
+      </div>
+      <div class="error-msg" id="annivErr"></div>
+      <div class="btn-row">
+        <button type="button" class="cta" id="sendWishesBtn">Send to My Universe 💌</button>
+      </div>
+    </section>
+
+    <!-- 10. MOOD CHECKER 2 -->
+    <section class="page" id="p-mood-after" hidden>
+      <span class="decor spark" aria-hidden="true">✧</span>
+      <div class="overline">Final Mood Check-In</div>
+      <h2>What is your mood level now?</h2>
+      <p>Your wishes have been safely sent to me 💜 Before we reach the end, tell me how your heart feels right now.</p>
+      <div class="mood-box">
+        <div class="mood-emoji" id="emojiAfter">🥰</div>
+        <div class="mood-label" id="labelAfter">Over the Moon!</div>
+        <div class="mood-score">Mood Level: <span id="valAfter">10</span> / 10</div>
+        <input type="range" min="1" max="10" value="10" class="slider" id="sliderAfter">
+      </div>
+      <div class="btn-row">
+        <button type="button" class="cta" id="saveMoodAfterBtn">Continue to Epilogue →</button>
+      </div>
+    </section>
+
+    <!-- 11. EPILOG -->
+    <section class="page" id="p-epilogue" hidden>
+      <span class="decor heart" aria-hidden="true">♥</span>
+      <div class="overline">Epilogue</div>
+      <div class="script">One last thing</div>
+      <h2>Before you close this page</h2>
+      <div class="divider" aria-hidden="true">✦</div>
+      <p class="romantic-verse">Thank you for being born, thank you for staying, and thank you for being my safest home even from miles away.</p>
+      <p class="romantic-verse">Whenever you miss me, you can always come back to this little purple universe. I am always cheering for you, praying for you, and loving you endlessly.</p>
+      <div class="btn-row">
+        <button type="button" class="cta" onclick="go('p-closing')">Open Our Final Page ✨</button>
+      </div>
+    </section>
+
+    <!-- 12. PENUTUP + KUMPULAN ANIMASI FOTO KITA -->
+    <section class="page" id="p-closing" hidden>
+      <span class="decor flower" aria-hidden="true">✿</span>
+      <span class="decor heart" aria-hidden="true">♥</span>
+      <div class="overline">Forever & Always</div>
+      <div class="script">Happy Birthday,</div>
+      <h1>Malopp</h1>
+      <div class="collage">
+        <div class="collage-item"><img src="us1.jpg" alt="Us 1" onerror="this.style.display='none'"></div>
+        <div class="collage-item"><img src="us2.jpg" alt="Us 2" onerror="this.style.display='none'"></div>
+        <div class="collage-item"><img src="us3.jpg" alt="Us 3" onerror="this.style.display='none'"></div>
+        <div class="collage-item"><img src="us4.jpg" alt="Us 4" onerror="this.style.display='none'"></div>
+      </div>
+      <p class="romantic-verse">No matter the distance, you are always my favorite place to return to. Happy birthday, my Lala love. 💜</p>
+      <div class="btn-row">
+        <button type="button" class="cta secondary" onclick="go('p-welcome')">↺ Replay Our Universe</button>
+      </div>
+      <div class="small">Made with all my heart · January 2nd ♡</div>
+    </section>
+  </main>
+
+  <script>
+    // ==========================================
+    // ⚙️ PENGATURAN UTAMA (UBAH DI SINI SAJA)
+    // ==========================================
+    const CONFIG = {
+      birthdayPassword: "02012002", // Tanggal lahir Lala (8 angka)
+      letters: [
+        // 0: Kamu di mata aku
+        "In my eyes, you are the softest kind of magic. You carry warmth wherever you go, and even on your quietest days, you somehow make my entire world feel brighter just by existing.",
+        // 1: Hal yang aku syukuri dari kamu
+        "I am endlessly grateful for your patience, your laughter, your kindness, and the way you choose to stay and grow with me—even when miles are between us. Thank you for being you.",
+        // 2: Harapan buat kamu
+        "At this new age, I pray that life treats you with the same gentleness you give to others. May your heart always stay peaceful, your smile stay bright, and every good thing find its way to you.",
+        // 3: Harapan buat hubungan kita
+        "I pray that every mile between us only makes our bond stronger, until the day we finally close the distance for good. Here's to many more birthdays, hand in hand, always choosing each other."
+      ]
+    };
+
+    // Navigation (SPA - Music never stops)
+    function go(id) {
+      document.querySelectorAll('.page').forEach(p => p.hidden = p.id !== id);
+      const target = document.getElementById(id);
+      target.style.animation = 'none';
+      void target.offsetWidth;
+      target.style.animation = '';
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+
+    // Mood Slider Helper
+    const moodMap = {
+      1: ["🌧️", "A Little Heavy"],
+      2: ["☁️", "Tired & Quiet"],
+      3: ["🌙", "A Bit Down"],
+      4: ["🍃", "Hanging In There"],
+      5: ["🫧", "Neutral & Calm"],
+      6: ["🌸", "Soft & Peaceful"],
+      7: ["✨", "Calm & Curious"],
+      8: ["💜", "Happy & Warm"],
+      9: ["🌟", "Glowing & Excited"],
+      10: ["🥰", "Over the Moon!"]
+    };
+    function bindMood(sliderId, emojiId, labelId, valId) {
+      const s = document.getElementById(sliderId);
+      const update = () => {
+        const [em, lb] = moodMap[s.value];
+        document.getElementById(emojiId).textContent = em;
+        document.getElementById(labelId).textContent = lb;
+        document.getElementById(valId).textContent = s.value;
+      };
+      s.addEventListener('input', update);
+      update();
+    }
+    bindMood('sliderBefore', 'emojiBefore', 'labelBefore', 'valBefore');
+    bindMood('sliderAfter', 'emojiAfter', 'labelAfter', 'valAfter');
+
+    // Audio Controller (iOS Safe)
+    const bgm = document.getElementById('bgm');
+    const musicToggle = document.getElementById('musicToggle');
+    const musicText = document.getElementById('musicText');
+
+    document.getElementById('startMusicBtn').addEventListener('click', () => {
+      bgm.play().then(() => {
+        musicToggle.hidden = false;
+        musicToggle.classList.remove('paused');
+        musicText.textContent = 'Bubbly · Playing';
+      }).catch(() => {
+        musicToggle.hidden = false;
+        musicToggle.classList.add('paused');
+        musicText.textContent = 'Tap to Play Music';
+      });
+      go('p-prep');
+    });
+
+    musicToggle.addEventListener('click', () => {
+      if (bgm.paused) {
+        bgm.play();
+        musicToggle.classList.remove('paused');
+        musicText.textContent = 'Bubbly · Playing';
+      } else {
+        bgm.pause();
+        musicToggle.classList.add('paused');
+        musicText.textContent = 'Music Paused';
+      }
+    });
+
+    // Birthday Password Gate (must be 02012002)
+    document.getElementById('unlockBdayBtn').addEventListener('click', () => {
+      const val = document.getElementById('bdayInput').value.trim();
+      const err = document.getElementById('bdayErr');
+      if (val === CONFIG.birthdayPassword) {
+        err.textContent = '';
+        go('p-candle');
+      } else {
+        err.textContent = 'Hmm, try again my love (hint: DDMMYYYY) 💜';
+      }
+    });
+
+    // Candle Ritual (15s wish -> 3-2-1 countdown -> blow)
+    const startWishBtn = document.getElementById('startWishBtn');
+    const blowBtn = document.getElementById('blowBtn');
+    const afterCandleBtn = document.getElementById('afterCandleBtn');
+    const candleTimer = document.getElementById('candleTimer');
+    const candleHint = document.getElementById('candleHint');
+    const flame = document.getElementById('flame');
+
+    startWishBtn.addEventListener('click', () => {
+      startWishBtn.hidden = true;
+      let sec = 15;
+      candleHint.textContent = 'Close your eyes and make your wish... ✨';
+      candleTimer.textContent = sec + 's';
+      const iv = setInterval(() => {
+        sec--;
+        if (sec > 0) {
+          candleTimer.textContent = sec + 's';
+        } else {
+          clearInterval(iv);
+          let cd = 3;
+          candleHint.textContent = 'Get ready to blow the candle...';
+          candleTimer.textContent = cd;
+          const iv2 = setInterval(() => {
+            cd--;
+            if (cd > 0) {
+              candleTimer.textContent = cd;
+            } else {
+              clearInterval(iv2);
+              candleTimer.textContent = 'Blow! 🌬️';
+              blowBtn.hidden = false;
+            }
+          }, 1000);
+        }
+      }, 1000);
+    });
+
+    blowBtn.addEventListener('click', () => {
+      flame.classList.add('out');
+      blowBtn.hidden = true;
+      candleTimer.textContent = '🎉 Yay! 🎉';
+      candleHint.textContent = 'May every single wish you made come true, Malopp 💜';
+      afterCandleBtn.hidden = false;
+    });
+
+    // Letter Tabs
+    const letterContent = document.getElementById('letterContent');
+    letterContent.textContent = CONFIG.letters[0];
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        letterContent.textContent = CONFIG.letters[Number(btn.dataset.tab)];
+      });
+    });
+
+    // Netlify Form Helper
+    function submitToNetlify(data) {
+      const body = new URLSearchParams({ 'form-name': 'malopp-wishes', ...data }).toString();
+      return fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body
+      }).catch(() => {});
+    }
+
+    // Send Wishes with Anniversary Password (any 8 digits ending in 2026)
+    document.getElementById('sendWishesBtn').addEventListener('click', async () => {
+      const pw = document.getElementById('annivInput').value.trim();
+      const err = document.getElementById('annivErr');
+      if (!/^\d{4}2026$/.test(pw)) {
+        err.textContent = 'Please enter 8 numbers ending with 2026 (DDMM2026) 💜';
+        return;
+      }
+      err.textContent = '';
+      const btn = document.getElementById('sendWishesBtn');
+      btn.disabled = true;
+      btn.textContent = 'Sending... ✨';
+
+      await submitToNetlify({
+        submission_type: 'Wishes & Mood Before',
+        mood_before: document.getElementById('sliderBefore').value + '/10 (' + document.getElementById('labelBefore').textContent + ')',
+        wish_1: document.getElementById('w1').value,
+        wish_2: document.getElementById('w2').value,
+        wish_3: document.getElementById('w3').value,
+        wish_4: document.getElementById('w4').value,
+        wish_5: document.getElementById('w5').value,
+        prayers: document.getElementById('prayers').value,
+        anniversary_date: pw
+      });
+
+      btn.disabled = false;
+      btn.textContent = 'Send to My Universe 💌';
+      go('p-mood-after');
+    });
+
+    // Save Mood After & Go to Epilogue
+    document.getElementById('saveMoodAfterBtn').addEventListener('click', async () => {
+      const btn = document.getElementById('saveMoodAfterBtn');
+      btn.disabled = true;
+      await submitToNetlify({
+        submission_type: 'Mood After',
+        mood_before: document.getElementById('sliderBefore').value + '/10',
+        mood_after: document.getElementById('sliderAfter').value + '/10 (' + document.getElementById('labelAfter').textContent + ')'
+      });
+      btn.disabled = false;
+      go('p-epilogue');
+    });
+  </script>
+</body>
+</html>
